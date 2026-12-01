@@ -1,45 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title == site.name %}{% assign full_title = site.name %}{% else %}{% assign full_title = page.title | append: " | " | append: site.name %}{% endif %}
+  {% assign meta_description = page.description | default: site.description %}
+  <title>{{ full_title }}</title>
+  <meta name="description" content="{{ meta_description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
 
-	<html>
-		<head>
-			<title>{{ page.title }}</title>
-			<!-- link to main stylesheet -->
-			<link rel="stylesheet" type="text/css" href="/css/main.css">
+  <!-- Link previews (Open Graph / Twitter) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:description" content="{{ meta_description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@RishiBommasani">
 
-			<!-- Font Awesome for icons -->
-			<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
-		</head>
-		<body>
-			<nav>
-	    		<ul>
-	        		<li><a href="/">Home</a></li>
-	        		<li><a href="/research">Research</a></li>
-	        		<li><a href="/policy">Policy</a></li>
-				<li><a href="/teaching">Teaching</a></li>
-				<li><a href="/bio">Bio</a></li>
-<!-- 				<li><a href="/collaborators">Collaborators</a></li> -->
-<!-- 	        		<li><a href="/service">Service</a></li>
-	        		<li><a href="/awards">Awards</a></li> -->
-				<li><a href="https://github.com/rishibommasani/rishibommasani.github.io/blob/master/cv/CV.pdf">CV</a></li>
-	    		</ul>
-			</nav>
-			<div class="container">
-			
-			{{ content }}
-			
-			</div><!-- /.container -->
-			<footer>
-			    <div class="icon-links">
-			        <a href="mailto:rishibommasani@gmail.com" class="icon-button email" title="Email">
-			            <i class="fas fa-envelope"></i>
-			        </a>
-			        <a href="https://twitter.com/RishiBommasani" class="icon-button twitter" title="Twitter" target="_blank">
-			            <i class="fab fa-twitter"></i>
-			        </a>
-			        <a href="https://scholar.google.com/citations?user=WMBXw1EAAAAJ&hl=en" class="icon-button scholar" title="Google Scholar" target="_blank">
-			            <i class="fas fa-graduation-cap"></i>
-			        </a>
-			    </div>
-			</footer>
-		</body>
-	</html>
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="/css/main.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/research">Research</a></li>
+      <li><a href="/policy">Policy</a></li>
+      <li><a href="/teaching">Teaching</a></li>
+      <li><a href="/bio">Bio</a></li>
+      <li><a href="/cv/CV.pdf">CV</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    {{ content }}
+  </div><!-- /.container -->
+
+  <footer>
+    <div class="icon-links">
+      <a href="mailto:rishibommasani@gmail.com" class="icon-button email" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://twitter.com/RishiBommasani" class="icon-button twitter" title="Twitter" target="_blank" rel="noopener">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="https://scholar.google.com/citations?user=WMBXw1EAAAAJ&hl=en" class="icon-button scholar" title="Google Scholar" target="_blank" rel="noopener">
+        <i class="fas fa-graduation-cap"></i>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

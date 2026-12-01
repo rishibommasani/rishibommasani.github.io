@@ -293,3 +293,15 @@ ul li {
 .research-list li:last-child {
   border-bottom: none;
 }
+
+/* Phones: use the full width instead of 70% of a narrow screen */
+@media (max-width: 700px) {
+    body {
+        width: auto;
+        margin: 32px 16px;
+    }
+    nav ul li {
+        display: inline-block;
+        margin: 0 16px 8px 0;
+    }
+}
