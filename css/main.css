@@ -294,6 +294,50 @@ ul li {
   border-bottom: none;
 }
 
+/* Homepage: recent research */
+.section-label,
+.media-highlights__label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #555;
+  margin: 0 0 8px 2px;
+}
+
+.recent {
+  margin: 28px 0 8px;
+}
+
+.recent-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.recent-list li {
+  font-size: 15px;
+  line-height: 1.45;
+  padding: 8px 0 8px 12px;
+  border-left: 2px solid #e2e2e8;
+  margin: 0 0 6px;
+}
+
+.recent-list li:hover {
+  border-left-color: navy;
+}
+
+.recent-meta {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.recent-more {
+  font-size: 14px;
+  margin: 10px 0 0 2px;
+}
+
 /* Phones: use the full width instead of 70% of a narrow screen */
 @media (max-width: 700px) {
     body {
