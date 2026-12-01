@@ -19,7 +19,7 @@ a {
 a:hover {
     font-family: Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
     text-decoration: underline;
-   color: hotpink;
+    color: #2f5fd0;
 }
 
 nav ul, footer ul {
@@ -51,8 +51,7 @@ footer {
 }
 
 ul li {
-    font-family: Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 20px; } 
-}
+    font-family: Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 20px; }
 
 .blurb {
   max-width: 960px;
@@ -188,51 +187,6 @@ ul li {
   color: #2c2c2c;
 }
 
-.teaching-page {
-  margin: 24px 0 12px;
-  display: grid;
-  gap: 18px;
-}
-
-.teaching-block h2 {
-  margin-bottom: 10px;
-}
-
-.teaching-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.teaching-card {
-  padding: 6px 2px;
-  border: none;
-  background: transparent;
-  box-shadow: none;
-}
-
-.teaching-meta {
-  display: flex;
-  justify-content: space-between;
-  font-weight: 700;
-  margin-bottom: 4px;
-}
-
-.teaching-course {
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.teaching-note {
-  margin-top: 4px;
-  font-size: 13px;
-  color: #666;
-  font-style: italic;
-}
-
 .policy-page {
   display: grid;
   gap: 14px;
@@ -245,13 +199,16 @@ ul li {
 }
 
 .policy-title {
-  font-size: 16px;
+  display: block;
+  font-size: 15px;
   font-weight: 700;
+  line-height: 1.4;
 }
 
 .policy-authors {
-  margin-top: 4px;
+  margin-top: 3px;
   font-size: 14px;
+  line-height: 1.45;
   color: #555;
 }
 
@@ -286,6 +243,7 @@ ul li {
 }
 
 .research-list li {
+  line-height: 1.5;
   padding: 10px 0;
   border-bottom: 1px solid #e5e5e5;
 }
@@ -323,7 +281,7 @@ ul li {
 }
 
 .recent-list li:hover {
-  border-left-color: navy;
+  border-left-color: #2f5fd0;
 }
 
 .recent-meta {
@@ -347,5 +305,43 @@ ul li {
     nav ul li {
         display: inline-block;
         margin: 0 16px 8px 0;
+    }
+    /* Bio card: less padding so the text isn't squeezed */
+    .bio-page {
+        padding: 18px 16px;
+        box-shadow: none;
+    }
+    .bio-page p {
+        font-size: 15.5px;
+        line-height: 1.65;
+    }
+    /* Research and Policy lists: tighter spacing between items */
+    .research-page {
+        gap: 4px;
+    }
+    .research-list,
+    .research-list--dense {
+        gap: 2px;
+    }
+    .policy-page {
+        gap: 2px;
+        margin-top: 8px;
+    }
+    h2 {
+        margin: 20px 0 6px;
+    }
+    /* Press logos: two per row instead of one */
+    .media-highlights__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 16px;
+    }
+    .media-logo {
+        width: auto;
+        height: 40px;
+    }
+    .media-logo img {
+        max-height: 32px;
+        max-width: 100%;
     }
 }
